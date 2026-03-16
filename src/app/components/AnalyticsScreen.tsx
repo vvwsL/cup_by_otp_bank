@@ -33,7 +33,7 @@ const summaryCards = [
   {
     key: "income",
     title: "Доходы",
-    amount: "87 500 ₽",
+    amount: "87 500₽",
     tone: "rgba(193, 255, 5, 0.10)",
     icon: TrendingUp,
     iconColor: "var(--otp-lime)",
@@ -42,7 +42,7 @@ const summaryCards = [
   {
     key: "expenses",
     title: "Расходы",
-    amount: "66 000 ₽",
+    amount: "76 000₽",
     tone: "rgba(255, 125, 50, 0.12)",
     icon: TrendingDown,
     iconColor: "var(--otp-orange)",
